@@ -1,0 +1,63 @@
+body{
+  background-color: rgba(0, 0, 0, 0.247);
+}
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 24px;
+  padding: 30px;
+  color: #fff;
+
+  background-color: #0f172a; /* dark navy */
+}
+
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-poster {
+  width: 100%;
+  max-width: 180px;
+  height: 270px;
+
+  object-fit: cover;
+  border-radius: 12px;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.movie-poster:hover {
+  transform: scale(1.07);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+}
+
+.movie-title {
+  margin-top: 10px;
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+}
+
+.movie-rating {
+  color: #facc15; /* yellow */
+  font-size: 13px;
+}
+
+.popular-grid{
+  background-color: #0f172a; /* dark navy */
+  border: #facc15;
+
+}
+/* h2{
+  color: #facc15;
+  background-color: black;
+  padding: 10px;
+} */
